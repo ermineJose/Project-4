@@ -1,0 +1,5 @@
+# Compiled binaries
+src/vfio_dma_demo
+
+# Logs (generated at runtime)
+logs/
